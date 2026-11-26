@@ -1,91 +1,29 @@
-# 🎬 CineVerse – Movie & TV Streaming Web Application
+# CineVerse
 
-CineVerse is a modern and responsive movie and TV show discovery web application built with **React.js, Vite, and TMDB API**. It allows users to explore trending movies, popular TV shows, search for titles, view detailed information, and save their favorite content.
+A responsive movie and TV discovery app built with React, Vite, React Router and the TMDB API.
 
-## ✨ Features
+## Run locally
 
-- 🏠 Home page with trending and popular content
-- 🎥 Explore popular and top-rated movies
-- 📺 Discover popular TV shows
-- 🔍 Search movies and TV shows
-- 📖 View movie and TV show details
-- ⭐ Display ratings and descriptions
-- 🎭 Explore cast information
-- ▶️ Access trailer links
-- ❤️ Add titles to favorites
-- 📚 Create a personal watchlist
-- 💾 Save favorites and watchlist using Local Storage
-- 📱 Fully responsive design
-- 🌙 Modern dark-themed user interface
+1. Install Node.js (LTS).
+2. Open this folder in VS Code.
+3. Open the terminal in this folder (the folder containing `package.json`).
+4. Run:
 
-## 🛠️ Technologies Used
+   ```bash
+   npm install
+   npm run dev
+   ```
 
-- React.js
-- Vite
-- JavaScript
-- CSS3
-- TMDB API
-- React Router
-- Lucide React Icons
-- Local Storage
+5. Open the Local URL shown by Vite, usually `http://localhost:5173/`.
 
-## ⚙️ Installation & Setup
+## Connect TMDB
 
-Follow these steps to run the project locally.
+1. Create an account at https://www.themoviedb.org/.
+2. Create an API Read Access Token in your account settings.
+3. In the project root, make a copy of `.env.example` and name the copy `.env`.
+4. Put your token after `VITE_TMDB_TOKEN=`.
+5. Stop and restart Vite (`Ctrl+C`, then `npm run dev`).
 
-### 1. Clone the Repository
+Without a token, the app displays a setup message instead of a blank screen.
 
-bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-
-### 2. Open the Project Folder
-
-bash
-cd cineverse-tmdb-app
-
-### 3. Install Dependencies
-
-bash
-npm install
-
-### 4. Configure TMDB API
-
-Create a .env file in the root directory of the project.
-
-Add your TMDB Read Access Token:
-
-env
-VITE_TMDB_TOKEN=YOUR_TMDB_READ_ACCESS_TOKEN
-
-**Important:** Replace the placeholder with your actual TMDB API Read Access Token. Never upload your private API token to GitHub.
-
-### 5. Start the Development Server
-
-bash
-npm run dev
-
-Open the local URL provided by Vite in your browser.
-
-## 🔑 API Used
-
-This project uses the **TMDB (The Movie Database) API** to retrieve movie and television show information.
-
-Website: https://www.themoviedb.org/
-
-API Documentation: https://developer.themoviedb.org/
-
-## 🎯 Project Purpose
-
-CineVerse was developed as a web development learning and portfolio project to practice React.js, API integration, responsive web design, component-based architecture, and state management.
-
-## 👩‍💻 Developer
-
-**Developed by:** Yasmeen Iqbal
-
-**Role:** Front-End Web Developer
-
-## 📜 Disclaimer
-
-This product uses the TMDB API but is not endorsed or certified by TMDB.
-
-Movie and TV show data and images are provided by TMDB.
+This is a movie/TV discovery catalogue. It does not host or stream copyrighted films.
