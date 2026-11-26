@@ -74,25 +74,6 @@ Website: https://www.themoviedb.org/
 
 API Documentation: https://developer.themoviedb.org/
 
-## 📁 Project Structure
-
-cineverse-tmdb-app/
-│
-├── public/
-├── src/
-│   ├── components/
-│   ├── pages/
-│   ├── services/
-│   ├── App.jsx
-│   ├── main.jsx
-│   └── styles.css
-│
-├── .env.example
-├── .gitignore
-├── index.html
-├── package.json
-└── README.md
-
 ## 🎯 Project Purpose
 
 CineVerse was developed as a web development learning and portfolio project to practice React.js, API integration, responsive web design, component-based architecture, and state management.
